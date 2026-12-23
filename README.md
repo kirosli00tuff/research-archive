@@ -5,6 +5,17 @@ These are the smaller experiments I ran from July to September 2026, while
 [PropExperiment](https://github.com/kirosli00tuff/PropExperiment) began on 2026-09-17. Those two are my
 main projects. Each repo here keeps its Git history and a card that sums it up.
 
+The experiments are finished and this archive is read-only.
+
+## Start with these three
+
+- [MLCryptoEngine](experiments/MLCryptoEngine/CARD.md), the largest. The model predicted the next move
+  well and still earned far less per trade than the fees.
+- [ORBExperiment](experiments/ORBExperiment/CARD.md). I measured slippage before I read any outcome. The
+  cost was too high for this design, so I closed it there.
+- [NPDExperiment](experiments/NPDExperiment/CARD.md). An LLM ranked stocks from anonymized numbers. It did
+  not beat a coin flip, and the test was too small to settle the question.
+
 ## The experiments
 
 Dates are first and last commit. Each card gives the figures and the files they come from.
@@ -48,6 +59,10 @@ git-filter-repo, so commit ids differ from the original repos. One mailmap line 
 address. My full name became my handle, kirosli00tuff. Personal contact details and one broker paper
 account ID were also replaced, in files and messages.
 
+On 2026-12-22 I rewrote the history once more. It removed wrong personal details about study from eight
+files and one commit message in PMExperiment and program-audit. No question, number, decision or result
+changed, and all commit dates are the same.
+
 `EXCLUDE.txt` lists what the build removed: databases, model files, archives, data and log folders,
 recorded vendor replies, program-audit's work/ folder and its findings on two of the repos it audited, key
 and env files, saved web pages, vendor price tables, bulk vendor reference data, wallet keypair files and
@@ -57,10 +72,9 @@ listing. Nothing shows I may share either.
 
 ## Licence
 
-I have not chosen a licence yet. Until I do, the default applies: all rights reserved.
+All rights reserved.
 
-These repos quote some third-party text. That text belongs to its owners. A licence I pick later will not
-cover it.
+These repos quote some third-party text. That text belongs to its owners.
 
 ## Tests
 
